@@ -1,19 +1,26 @@
-#okul{
+
+
+#okul {
     border: 2px double black;
-    width: 500px ;
-    height: 80%;
-    margin: 0;
-    padding: 0; 
+    width: 700px;
+    min-height: 500px;
+    margin: 20px auto;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: white;
 }
-#eader{
-    border: 2px solid red;
-    background-color:darkblue;
+
+header {
+    border: 1px solid black;
+    width: 100%;
+    background-color: darkblue;
     color: white;
-    border-radius: 1px;
-    margin: auto; 
-    width: 500px;
-    height: 80%;
+    
+    border-radius: 5px;
 }
-header>h1{
-    margin: 0;
+
+header h1 {
+    margin: 10px;
 }
+
+
