@@ -1,9 +1,10 @@
 body{
 
     background-color: rgb(157, 160, 145);
-    justify-content: center;
-    align-items: center;
+    justify-content: center ;
+    align-items:center;
     display: flex;
+    padding: 200px 250px;
 
 }
 div{
@@ -49,5 +50,22 @@ div{
     justify-self: center;
     align-items: center;
     display: flex;
-
 }
+
+
+@media screen and (min-width: 400px) 
+          {
+.div4{display: inline;}
+          }  
+@media screen and (min-width: 600px) 
+          {
+.div3{display: inline;}
+          } 
+@media screen and (min-width: 800px) 
+          {
+.div2{display: inline;}
+          }
+@media screen and (min-width: 1000px) 
+          {
+.div1{display: inline;}
+          } 
