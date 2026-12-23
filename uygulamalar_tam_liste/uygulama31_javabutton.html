@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head></head>
+    <body>
+        <script>
+            function darkMode(){
+    document.getElementsByTagName("body")[0].style.color="white";
+    document.getElementsByTagName("body")[0].style.backgroundColor="black";
+    document.getElementsByTagName("body")[0].innerText="Sayfamız Artık Siyah";
+}
+function lightMode(){
+    document.getElementsByTagName("body")[0].style.color="black";
+    document.getElementsByTagName("body")[0].style.backgroundColor="white";
+    document.getElementsByTagName("body")[0].innerText="Sayfamız Artık beyaz";
+}
+        </script>
+            <button type="button" onclick="darkMode()">Gece Modu</button>
+            <button type="button" onclick="lightMode()">Gündüz Modu</button>
+    </body>
+</html>
