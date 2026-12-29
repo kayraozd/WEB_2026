@@ -1,0 +1,1 @@
+alert("Sayfa 1")
